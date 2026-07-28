@@ -1,0 +1,57 @@
+==================================================
+RAPPORT DE SYNTHÈSE - GÉOPROSPECTION PAR IA & SATELLITE
+==================================================
+
+Zone d'étude : Socle Birimien (Afrique de l'Ouest)
+Modèle d'IA utilisé : Isolation Forest (Détection d'anomalies)
+Nombre de cibles identifiées : 50
+
+--------------------------------------------------
+TOP 5 DES CIBLES PRIORITAIRES DE TERRAIN
+--------------------------------------------------
+
+Cible N°1
+ - Coordonnées (Lon, Lat) : -3.029453, 7.240402
+ - Score de prospection : 90.31 / 100
+ - Ratio Oxydes de fer : 1.39
+ - Ratio Argiles : 3.83
+ - Altitude (SRTM MNT) : 264.0 m
+ - Pente du terrain : 2.09°
+
+Cible N°2
+ - Coordonnées (Lon, Lat) : -2.916263, 7.232637
+ - Score de prospection : 89.72 / 100
+ - Ratio Oxydes de fer : 1.25
+ - Ratio Argiles : 4.14
+ - Altitude (SRTM MNT) : 268.0 m
+ - Pente du terrain : 3.94°
+
+Cible N°3
+ - Coordonnées (Lon, Lat) : -2.564442, 6.914911
+ - Score de prospection : 88.35 / 100
+ - Ratio Oxydes de fer : 1.44
+ - Ratio Argiles : 3.54
+ - Altitude (SRTM MNT) : 248.0 m
+ - Pente du terrain : 4.66°
+
+Cible N°4
+ - Coordonnées (Lon, Lat) : -2.912770, 7.236076
+ - Score de prospection : 87.74 / 100
+ - Ratio Oxydes de fer : 1.30
+ - Ratio Argiles : 3.86
+ - Altitude (SRTM MNT) : 245.0 m
+ - Pente du terrain : 3.94°
+
+Cible N°5
+ - Coordonnées (Lon, Lat) : -2.522479, 6.815490
+ - Score de prospection : 87.21 / 100
+ - Ratio Oxydes de fer : 1.38
+ - Ratio Argiles : 3.59
+ - Altitude (SRTM MNT) : 208.0 m
+ - Pente du terrain : 11.20°
+
+--------------------------------------------------
+RECOMMANDATIONS POUR LE SUIVI SUR LE TERRAIN :
+1. Privilégier les cibles présentant des pentes faibles (< 5°) pour limiter les altérations colluviales.
+2. Effectuer des prélèvements de sols/roches ciblés aux coordonnées du Top 5 pour validation géochimique.
+==================================================

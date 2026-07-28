@@ -1,0 +1,805 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.0294526080696955,
+                    7.240402066190567
+                ]
+            },
+            "properties": {
+                "rank_score": 90.31,
+                "iron_oxide": 1.39,
+                "clay_minerals": 3.83,
+                "ferrous_minerals": 1.49
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.916263006035096,
+                    7.232636905779505
+                ]
+            },
+            "properties": {
+                "rank_score": 89.72,
+                "iron_oxide": 1.25,
+                "clay_minerals": 4.14,
+                "ferrous_minerals": 1.58
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.564442498067389,
+                    6.914911482823731
+                ]
+            },
+            "properties": {
+                "rank_score": 88.35,
+                "iron_oxide": 1.44,
+                "clay_minerals": 3.54,
+                "ferrous_minerals": 1.25
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.912770094283383,
+                    7.2360758695435345
+                ]
+            },
+            "properties": {
+                "rank_score": 87.74,
+                "iron_oxide": 1.3,
+                "clay_minerals": 3.86,
+                "ferrous_minerals": 1.39
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.5224794538498125,
+                    6.815489632349741
+                ]
+            },
+            "properties": {
+                "rank_score": 87.21,
+                "iron_oxide": 1.38,
+                "clay_minerals": 3.59,
+                "ferrous_minerals": 1.34
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.7436686976437312,
+                    7.453738940261222
+                ]
+            },
+            "properties": {
+                "rank_score": 87.05,
+                "iron_oxide": 1.28,
+                "clay_minerals": 3.83,
+                "ferrous_minerals": 1.49
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.529273550674948,
+                    6.8092540261253385
+                ]
+            },
+            "properties": {
+                "rank_score": 86.77,
+                "iron_oxide": 1.43,
+                "clay_minerals": 3.43,
+                "ferrous_minerals": 1.23
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.9117972924303643,
+                    7.209473671820478
+                ]
+            },
+            "properties": {
+                "rank_score": 86.46,
+                "iron_oxide": 1.23,
+                "clay_minerals": 3.92,
+                "ferrous_minerals": 1.44
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.036831420064017,
+                    7.375749642949148
+                ]
+            },
+            "properties": {
+                "rank_score": 86.12,
+                "iron_oxide": 1.27,
+                "clay_minerals": 3.8,
+                "ferrous_minerals": 1.31
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.122455701764133,
+                    7.036674058827278
+                ]
+            },
+            "properties": {
+                "rank_score": 85.8,
+                "iron_oxide": 1.22,
+                "clay_minerals": 3.91,
+                "ferrous_minerals": 1.69
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.8738485854979743,
+                    7.318571858756927
+                ]
+            },
+            "properties": {
+                "rank_score": 85.73,
+                "iron_oxide": 1.26,
+                "clay_minerals": 3.78,
+                "ferrous_minerals": 1.38
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.739893625094976,
+                    7.318937195986296
+                ]
+            },
+            "properties": {
+                "rank_score": 85.49,
+                "iron_oxide": 1.57,
+                "clay_minerals": 2.94,
+                "ferrous_minerals": 1.09
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.513930657787097,
+                    7.454097367327537
+                ]
+            },
+            "properties": {
+                "rank_score": 85.37,
+                "iron_oxide": 1.26,
+                "clay_minerals": 3.77,
+                "ferrous_minerals": 1.6
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.890417832437032,
+                    7.274657992482233
+                ]
+            },
+            "properties": {
+                "rank_score": 84.5,
+                "iron_oxide": 1.17,
+                "clay_minerals": 3.91,
+                "ferrous_minerals": 1.34
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.86855284132062,
+                    7.358801028627772
+                ]
+            },
+            "properties": {
+                "rank_score": 84.37,
+                "iron_oxide": 1.25,
+                "clay_minerals": 3.71,
+                "ferrous_minerals": 1.51
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.5621482628460264,
+                    7.414597361243867
+                ]
+            },
+            "properties": {
+                "rank_score": 84.18,
+                "iron_oxide": 1.23,
+                "clay_minerals": 3.74,
+                "ferrous_minerals": 1.54
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.868744509252394,
+                    7.383445499829911
+                ]
+            },
+            "properties": {
+                "rank_score": 82.24,
+                "iron_oxide": 1.46,
+                "clay_minerals": 2.98,
+                "ferrous_minerals": 1.17
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.340562159307309,
+                    7.1194547702715
+                ]
+            },
+            "properties": {
+                "rank_score": 81.92,
+                "iron_oxide": 1.33,
+                "clay_minerals": 3.29,
+                "ferrous_minerals": 1.25
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.1056568127462283,
+                    7.136821971587728
+                ]
+            },
+            "properties": {
+                "rank_score": 81.21,
+                "iron_oxide": 1.24,
+                "clay_minerals": 3.45,
+                "ferrous_minerals": 1.42
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.2894012724662245,
+                    6.551710473103916
+                ]
+            },
+            "properties": {
+                "rank_score": 80.79,
+                "iron_oxide": 1.16,
+                "clay_minerals": 3.63,
+                "ferrous_minerals": 1.5
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.332828490585336,
+                    6.749070507065508
+                ]
+            },
+            "properties": {
+                "rank_score": 80.79,
+                "iron_oxide": 1.43,
+                "clay_minerals": 2.92,
+                "ferrous_minerals": 1.13
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.029948269672736,
+                    7.382850510672307
+                ]
+            },
+            "properties": {
+                "rank_score": 80.41,
+                "iron_oxide": 1.1,
+                "clay_minerals": 3.77,
+                "ferrous_minerals": 1.5
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.990050019456272,
+                    7.483741349423326
+                ]
+            },
+            "properties": {
+                "rank_score": 80.07,
+                "iron_oxide": 1.22,
+                "clay_minerals": 3.43,
+                "ferrous_minerals": 1.35
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.5997751491089542,
+                    7.469116614220039
+                ]
+            },
+            "properties": {
+                "rank_score": 78.4,
+                "iron_oxide": 1.13,
+                "clay_minerals": 3.51,
+                "ferrous_minerals": 1.38
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.460234672932694,
+                    7.059590479098863
+                ]
+            },
+            "properties": {
+                "rank_score": 78.31,
+                "iron_oxide": 0.99,
+                "clay_minerals": 3.89,
+                "ferrous_minerals": 1.58
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.5528833586521964,
+                    6.624200333323924
+                ]
+            },
+            "properties": {
+                "rank_score": 78.27,
+                "iron_oxide": 1.2,
+                "clay_minerals": 3.32,
+                "ferrous_minerals": 1.32
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.2289860115580504,
+                    6.724692306858144
+                ]
+            },
+            "properties": {
+                "rank_score": 78.24,
+                "iron_oxide": 1.16,
+                "clay_minerals": 3.44,
+                "ferrous_minerals": 1.54
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.6833943991926086,
+                    7.349517394118708
+                ]
+            },
+            "properties": {
+                "rank_score": 78.14,
+                "iron_oxide": 1.15,
+                "clay_minerals": 3.44,
+                "ferrous_minerals": 1.4
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.97046558311834,
+                    7.2981783091419485
+                ]
+            },
+            "properties": {
+                "rank_score": 77.64,
+                "iron_oxide": 1.12,
+                "clay_minerals": 3.49,
+                "ferrous_minerals": 1.37
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.159647075322503,
+                    7.278307946195562
+                ]
+            },
+            "properties": {
+                "rank_score": 77.08,
+                "iron_oxide": 1.07,
+                "clay_minerals": 3.58,
+                "ferrous_minerals": 1.49
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.601322361576228,
+                    6.588882579551589
+                ]
+            },
+            "properties": {
+                "rank_score": 75.8,
+                "iron_oxide": 1.28,
+                "clay_minerals": 2.92,
+                "ferrous_minerals": 1.32
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.762029784969694,
+                    7.260338012405894
+                ]
+            },
+            "properties": {
+                "rank_score": 75.33,
+                "iron_oxide": 1.14,
+                "clay_minerals": 3.25,
+                "ferrous_minerals": 1.38
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.4767566207063862,
+                    6.725210236079354
+                ]
+            },
+            "properties": {
+                "rank_score": 74.94,
+                "iron_oxide": 1.4,
+                "clay_minerals": 2.53,
+                "ferrous_minerals": 1.03
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.4046757518241586,
+                    7.321735800074234
+                ]
+            },
+            "properties": {
+                "rank_score": 74.26,
+                "iron_oxide": 0.98,
+                "clay_minerals": 3.56,
+                "ferrous_minerals": 1.59
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.8683520702054395,
+                    7.262749338713223
+                ]
+            },
+            "properties": {
+                "rank_score": 71.17,
+                "iron_oxide": 1.33,
+                "clay_minerals": 2.39,
+                "ferrous_minerals": 1.13
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.4758633837785684,
+                    6.864421819815022
+                ]
+            },
+            "properties": {
+                "rank_score": 70.73,
+                "iron_oxide": 1.27,
+                "clay_minerals": 2.51,
+                "ferrous_minerals": 1.18
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.4958842356273725,
+                    7.43671601109738
+                ]
+            },
+            "properties": {
+                "rank_score": 69.43,
+                "iron_oxide": 1.09,
+                "clay_minerals": 2.89,
+                "ferrous_minerals": 1.24
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.5642060692930992,
+                    7.414935290712261
+                ]
+            },
+            "properties": {
+                "rank_score": 69.36,
+                "iron_oxide": 1.28,
+                "clay_minerals": 2.38,
+                "ferrous_minerals": 1.3
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.857748236263388,
+                    7.276078923770498
+                ]
+            },
+            "properties": {
+                "rank_score": 69.08,
+                "iron_oxide": 0.99,
+                "clay_minerals": 3.12,
+                "ferrous_minerals": 1.5
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.416733797794857,
+                    6.895682445789872
+                ]
+            },
+            "properties": {
+                "rank_score": 65.8,
+                "iron_oxide": 0.73,
+                "clay_minerals": 3.52,
+                "ferrous_minerals": 1.54
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.064681130475529,
+                    7.221182929737933
+                ]
+            },
+            "properties": {
+                "rank_score": 63.85,
+                "iron_oxide": 1.2,
+                "clay_minerals": 2.14,
+                "ferrous_minerals": 1.13
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.198876426698127,
+                    7.055629414148568
+                ]
+            },
+            "properties": {
+                "rank_score": 62.82,
+                "iron_oxide": 0.92,
+                "clay_minerals": 2.79,
+                "ferrous_minerals": 1.4
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.0874691709581388,
+                    6.669355378354279
+                ]
+            },
+            "properties": {
+                "rank_score": 62.48,
+                "iron_oxide": 0.94,
+                "clay_minerals": 2.71,
+                "ferrous_minerals": 1.49
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.6274971191152057,
+                    7.48530023015056
+                ]
+            },
+            "properties": {
+                "rank_score": 61.4,
+                "iron_oxide": 0.97,
+                "clay_minerals": 2.52,
+                "ferrous_minerals": 1.44
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.9823983604172466,
+                    7.03425464216958
+                ]
+            },
+            "properties": {
+                "rank_score": 56.33,
+                "iron_oxide": 0.83,
+                "clay_minerals": 2.49,
+                "ferrous_minerals": 1.71
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.789365430358833,
+                    6.600899731296336
+                ]
+            },
+            "properties": {
+                "rank_score": 56.18,
+                "iron_oxide": 0.85,
+                "clay_minerals": 2.43,
+                "ferrous_minerals": 1.83
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.047632496965313,
+                    6.535917466262746
+                ]
+            },
+            "properties": {
+                "rank_score": 55.32,
+                "iron_oxide": 0.63,
+                "clay_minerals": 2.93,
+                "ferrous_minerals": 2.08
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.112255684086,
+                    6.587499771368972
+                ]
+            },
+            "properties": {
+                "rank_score": 55.04,
+                "iron_oxide": 0.62,
+                "clay_minerals": 2.92,
+                "ferrous_minerals": 2.2
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.1081116518462264,
+                    6.548157637243684
+                ]
+            },
+            "properties": {
+                "rank_score": 52.18,
+                "iron_oxide": 0.57,
+                "clay_minerals": 2.81,
+                "ferrous_minerals": 2.13
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.3010799032464737,
+                    6.6500353421052525
+                ]
+            },
+            "properties": {
+                "rank_score": 46.1,
+                "iron_oxide": 0.82,
+                "clay_minerals": 1.66,
+                "ferrous_minerals": 1.79
+            }
+        }
+    ]
+}
